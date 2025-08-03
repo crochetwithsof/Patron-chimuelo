@@ -1,0 +1,90 @@
+body {
+  font-family: 'Segoe UI', sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #ffd1dc;
+  color: #333;
+}
+
+header {
+  background-color: #fceee7;
+  padding: 20px;
+  text-align: center;
+}
+
+header h1 {
+  color: #7a2e2e;
+  margin: 0;
+  font-size: 2.5em;
+}
+
+.autor {
+  font-style: italic;
+  font-size: 0.9em;
+  color: #aa6b6b;
+}
+
+.contenido {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 40px;
+  padding: 30px;
+  flex-wrap: wrap;
+}
+
+.imagen img {
+  width: 300px;
+  height: 300px;
+  object-fit: cover;
+  border-radius: 20px;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.3);
+}
+
+.listas {
+  max-width: 350px;
+}
+
+.listas h2 {
+  color: #7a2e2e;
+  font-size: 1.4em;
+  margin-top: 0;
+}
+
+.listas ul {
+  list-style-type: disc;
+  padding-left: 0;
+  margin-bottom: 20px;
+  line-height: 1.6;
+}
+
+
+.bloques-flex {
+  display: flex;
+  gap: 40px;
+  justify-content: center;
+  margin-bottom: 40px;
+}
+
+.bloque {
+  background: #fceee7;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+  min-width: 250px;
+  max-width: 350px;
+}
+
+@media (max-width: 700px) {
+  .bloques-flex {
+    flex-direction: column;
+    align-items: center;
+  }
+  
+}
+  .listas {
+    text-align: left;
+  }
+
+
+
